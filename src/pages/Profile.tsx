@@ -6,6 +6,7 @@ import { useMarket } from '@/lib/market';
 import { LanguageSelect } from '@/components/LanguageSelect';
 import { useLang } from '@/lib/i18n';
 import { AlertTriangle, Bell, Info, Star, ShieldCheck } from 'lucide-react';
+import { GuestProfile } from '@/components/GuestProfile';
 import type { PriceAlert, WatchlistItem } from '@/lib/types';
 
 interface ProfileProps {
@@ -65,6 +66,7 @@ export function Profile({ watchlist, alerts, notifPermission, onEnableNotificati
         <p className="mt-1 text-sm text-slate-500">{t("profile.sub")}</p>
       </div>
 
+      {!user && !loading && <GuestProfile />}
       <section className="card p-6"><div className="flex items-center gap-4">
         <span className="flex h-14 w-14 items-center justify-center rounded-full bg-gradient-to-br from-navy-600 to-navy-900 text-lg font-bold text-white">
           <svg viewBox="0 0 48 48" className="h-7 w-7" fill="none" aria-hidden="true">
