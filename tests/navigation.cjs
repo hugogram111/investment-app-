@@ -1,0 +1,40 @@
+const { chromium } = require('playwright-core');
+const assert = require('node:assert/strict');
+(async () => {
+  const browser = await chromium.launch({executablePath:process.env.BROWSER_EXECUTABLE, args:['--no-sandbox']});
+  try {
+    const p = await browser.newPage({locale:'da-DK',viewport:{width:390,height:844}});
+    p.setDefaultTimeout(9000);
+    const errors = [];
+    p.on('pageerror', e => errors.push(e.message));
+    await p.route('**/api/**', r => r.abort());
+    await p.route('https://fonts.*/**', r => r.abort());
+    await p.goto(process.env.TEST_URL || 'http://127.0.0.1:5173/');
+    await p.locator('h1').waitFor();
+    assert.equal(await p.title(),'Klarsyn');
+    assert.match(await p.locator('header').innerText(),/Klarsyn/);
+    const search = p.locator('main input');
+    await search.fill('Novo B');
+    await search.press('Enter');
+    await p.waitForURL('**#stock/NOVO-B.CO');
+    await p.getByRole('button',{name:'Opret en prisalarm'}).click();
+    await p.locator('#alert-stock').waitFor();
+    assert.equal(await p.locator('#alert-stock').inputValue(),'NOVO-B.CO');
+    await p.locator('#alert-up').fill('0x10');
+    await p.getByRole('button',{name:'Opret alarm',exact:true}).click();
+    await p.getByRole('alert').waitFor();
+    await p.locator('#alert-up').fill('2,5');
+    await p.getByRole('button',{name:'Opret alarm',exact:true}).click();
+    await p.waitForFunction(()=>JSON.parse(localStorage.getItem('iw-private-alerts-v2')||'[]').length===2);
+    await p.evaluate(()=>location.hash='stocks');
+    const box=p.getByRole('searchbox');
+    await box.fill('BRK.B');
+    await box.press('Enter');
+    await p.waitForURL('**#stock/BRK-B');
+    await p.goBack();
+    await box.waitFor();
+    assert.equal(await box.inputValue(),'BRK.B');
+    assert.deepEqual(errors,[]);
+    console.log('Navigation, branding, alert pair and search passed');
+  } finally { await browser.close(); }
+})().catch(e=>{console.error(e);process.exit(1)});

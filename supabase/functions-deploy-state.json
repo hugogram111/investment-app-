@@ -1,0 +1,17 @@
+{
+  "projectId": "73870471",
+  "functions": {
+    "check-alerts": {
+      "hasChanged": false,
+      "hash": "f1e907c66b47256e856989c75f62f024925510bea3ae51486f19969f19cfcb51f72334f37cf6aa632f299161f777de4c4b0111eb5f9a3075fd755a9c0624af80"
+    },
+    "market-quotes": {
+      "hasChanged": false,
+      "hash": "ef3574d405b74fcb8b096151a92040f698c25467c758aa029cc043a3f0185cb0f72334f37cf6aa632f299161f777de4c4b0111eb5f9a3075fd755a9c0624af80"
+    },
+    "market-research": {
+      "hasChanged": false,
+      "hash": "c157551414ae53aaf044a69cb52644ced7fd5a3d1df54609d87d9fb30cc405d6f72334f37cf6aa632f299161f777de4c4b0111eb5f9a3075fd755a9c0624af80"
+    }
+  }
+}

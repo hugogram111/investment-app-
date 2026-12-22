@@ -1,0 +1,8 @@
+{
+  "name": "Klarsyn",
+  "image": "mcr.microsoft.com/devcontainers/javascript-node:1-22-bookworm",
+  "forwardPorts": [5173],
+  "portsAttributes": {"5173": {"label": "Klarsyn", "onAutoForward": "openPreview"}},
+  "postCreateCommand": "npm ci",
+  "postStartCommand": "bash .devcontainer/start.sh"
+}

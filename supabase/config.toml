@@ -1,0 +1,13 @@
+# Supabase config
+
+[functions.market-quotes]
+verify_jwt = false
+entrypoint = "./functions/market-quotes/index.ts"
+
+[functions.market-research]
+verify_jwt = false
+entrypoint = "./functions/market-research/index.ts"
+
+[functions.check-alerts]
+verify_jwt = false
+entrypoint = "./functions/check-alerts/index.ts"

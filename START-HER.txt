@@ -1,0 +1,28 @@
+Pak hele mappen ud, og dobbeltklik på Start-Klarsyn.cmd på Windows. Behold vinduet åbent under testen. Du skal have Node.js LTS installeret.
+
+Manuel start
+Klarsyn v8 – Windows
+1. Pak hele ZIP-filen ud. Åbn den udpakkede mappe, hvor package.json ligger.
+2. Skriv cmd i Stifinders adresselinje, og tryk Enter.
+3. Kør npm ci og derefter npm run dev (kræver Node.js 22.12 eller nyere og internet).
+4. Åbn den lokale adresse, fx http://localhost:5173, og behold terminalen åben.
+5. Vælg Aktier. Søg fx på NVDA, AAPL eller NOVO-B.CO. Brug stjernen til at følge aktien.
+   Flere aktier kan søges med komma imellem. Klik på et selskab for historik og kursmål.
+
+Ved senere opstart er npm run dev nok. Åbning af index.html direkte starter ikke dataserveren.
+Kurs og analytikertal kræver ingen nøgle lokalt. Se README.md om dækning og offentlig drift.
+
+Nyheder og Min portefølje
+1. Vælg Nyheder og søg efter navn eller symbol. Tryk på Hele markedet for at nulstille.
+2. Vælg Min portefølje. Brug Nuværende eller Planlagt, og søg efter en position.
+3. Indtast positionens samlede værdi i danske kroner. Du kan ændre eller fjerne den senere.
+4. Vælg avisikonet ved en position for at læse de tilhørende nyheder.
+5. Hvis din anden liste er tom, kan du kopiere den første og eksperimentere uden at ændre originalen.
+
+Beløb og lister gemmes kun i denne browser på samme adresse og port. Brug samme adresse som før for at finde tidligere gemte data. Værdierne er manuelle og følger ikke automatisk kurserne.
+
+Prøv de nye funktioner
+1. Søg efter IE00BK5BQT80 eller Nordnet i Min portefølje.
+2. Søg efter et ukendt navn og vælg Tilføj manuelt nederst. Vælg kategori og indtast f.eks. 1250,50.
+3. Åbn Krypto og søg efter BTC. Vælg Prisalarmer, Fast kurs, og indtast en øvre eller nedre grænse i DKK. I den lokale version skal fanen være åben og synlig for at kontrollere kurserne.
+4. Vælg Oversæt under en nyhed. Vælg enten hele artiklen eller overskriften og resuméet.

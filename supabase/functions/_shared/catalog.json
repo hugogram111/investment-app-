@@ -1,0 +1,1352 @@
+{
+  "VWCE.DE": {
+    "isin": "IE00BK5BQT80",
+    "currency": "EUR"
+  },
+  "VUAA.DE": {
+    "isin": "IE00BFMXXD54",
+    "currency": "EUR"
+  },
+  "VUSA.AS": {
+    "isin": "IE00B3XXRP09",
+    "currency": "EUR"
+  },
+  "EUNL.DE": {
+    "isin": "IE00B4L5Y983",
+    "currency": "EUR"
+  },
+  "IWDA.AS": {
+    "isin": "IE00B4L5Y983",
+    "currency": "EUR"
+  },
+  "IS3N.DE": {
+    "isin": "IE00BKM4GZ66",
+    "currency": "EUR"
+  },
+  "IUSQ.DE": {
+    "isin": "IE00B6R52259",
+    "currency": "EUR"
+  },
+  "IUSN.DE": {
+    "isin": "IE00BF4RFH31",
+    "currency": "EUR"
+  },
+  "QDVE.DE": {
+    "isin": "IE00B3WJKG14",
+    "currency": "EUR"
+  },
+  "SXR8.DE": {
+    "isin": "IE00B5BMR087",
+    "currency": "EUR"
+  },
+  "CSPX.L": {
+    "isin": "IE00B5BMR087",
+    "currency": "USD"
+  },
+  "XDWD.DE": {
+    "isin": "IE00BJ0KDQ92",
+    "currency": "EUR"
+  },
+  "XMME.DE": {
+    "isin": "IE00BTJRMP35",
+    "currency": "EUR"
+  },
+  "SPVIGAKL.CO": {
+    "isin": "DK0060747822",
+    "currency": "DKK"
+  },
+  "SPIEMIKL.CO": {
+    "isin": "DK0060300762",
+    "currency": "DKK"
+  },
+  "SPIUSGKL.CO": {
+    "isin": "DK0010298272",
+    "currency": "DKK"
+  },
+  "DKIDKIX.CO": {
+    "isin": "DK0010266238",
+    "currency": "DKK"
+  },
+  "DKIVAKK.CO": {
+    "isin": "DK0016248222",
+    "currency": "DKK"
+  },
+  "DKIGI.CO": {
+    "isin": "DK0010263052",
+    "currency": "DKK"
+  },
+  "NN-GLOBAL": {
+    "is_manual": true,
+    "currency": "DKK"
+  },
+  "NN-DK": {
+    "is_manual": true,
+    "currency": "DKK"
+  },
+  "NN-USA": {
+    "is_manual": true,
+    "currency": "DKK"
+  },
+  "NN-TECH": {
+    "is_manual": true,
+    "currency": "DKK"
+  },
+  "NN-EU": {
+    "is_manual": true,
+    "currency": "DKK"
+  },
+  "NN-EM": {
+    "is_manual": true,
+    "currency": "DKK"
+  },
+  "BTC-DKK": {
+    "coinId": "bitcoin",
+    "currency": "DKK",
+    "symbol": "BTC"
+  },
+  "ETH-DKK": {
+    "coinId": "ethereum",
+    "currency": "DKK",
+    "symbol": "ETH"
+  },
+  "USDT-DKK": {
+    "coinId": "tether",
+    "currency": "DKK",
+    "symbol": "USDT"
+  },
+  "USDC-DKK": {
+    "coinId": "usd-coin",
+    "currency": "DKK",
+    "symbol": "USDC"
+  },
+  "BNB-DKK": {
+    "coinId": "binancecoin",
+    "currency": "DKK",
+    "symbol": "BNB"
+  },
+  "XRP-DKK": {
+    "coinId": "ripple",
+    "currency": "DKK",
+    "symbol": "XRP"
+  },
+  "SOL-DKK": {
+    "coinId": "solana",
+    "currency": "DKK",
+    "symbol": "SOL"
+  },
+  "FIGR-HELOC-DKK": {
+    "coinId": "figure-heloc",
+    "currency": "DKK",
+    "symbol": "FIGR_HELOC"
+  },
+  "TRX-DKK": {
+    "coinId": "tron",
+    "currency": "DKK",
+    "symbol": "TRX"
+  },
+  "HYPE-DKK": {
+    "coinId": "hyperliquid",
+    "currency": "DKK",
+    "symbol": "HYPE"
+  },
+  "ZEC-DKK": {
+    "coinId": "zcash",
+    "currency": "DKK",
+    "symbol": "ZEC"
+  },
+  "LEO-DKK": {
+    "coinId": "leo-token",
+    "currency": "DKK",
+    "symbol": "LEO"
+  },
+  "USDS-DKK": {
+    "coinId": "usds",
+    "currency": "DKK",
+    "symbol": "USDS"
+  },
+  "DOGE-DKK": {
+    "coinId": "dogecoin",
+    "currency": "DKK",
+    "symbol": "DOGE"
+  },
+  "XMR-DKK": {
+    "coinId": "monero",
+    "currency": "DKK",
+    "symbol": "XMR"
+  },
+  "LINK-DKK": {
+    "coinId": "chainlink",
+    "currency": "DKK",
+    "symbol": "LINK"
+  },
+  "WBT-DKK": {
+    "coinId": "whitebit",
+    "currency": "DKK",
+    "symbol": "WBT"
+  },
+  "USDE-DKK": {
+    "coinId": "ethena-usde",
+    "currency": "DKK",
+    "symbol": "USDE"
+  },
+  "ADA-DKK": {
+    "coinId": "cardano",
+    "currency": "DKK",
+    "symbol": "ADA"
+  },
+  "DAI-DKK": {
+    "coinId": "dai",
+    "currency": "DKK",
+    "symbol": "DAI"
+  },
+  "XLM-DKK": {
+    "coinId": "stellar",
+    "currency": "DKK",
+    "symbol": "XLM"
+  },
+  "BCH-DKK": {
+    "coinId": "bitcoin-cash",
+    "currency": "DKK",
+    "symbol": "BCH"
+  },
+  "CC-DKK": {
+    "coinId": "canton-network",
+    "currency": "DKK",
+    "symbol": "CC"
+  },
+  "LTC-DKK": {
+    "coinId": "litecoin",
+    "currency": "DKK",
+    "symbol": "LTC"
+  },
+  "RLUSD-DKK": {
+    "coinId": "ripple-usd",
+    "currency": "DKK",
+    "symbol": "RLUSD"
+  },
+  "XAUT-DKK": {
+    "coinId": "tether-gold",
+    "currency": "DKK",
+    "symbol": "XAUT"
+  },
+  "NEAR-DKK": {
+    "coinId": "near",
+    "currency": "DKK",
+    "symbol": "NEAR"
+  },
+  "USDG-DKK": {
+    "coinId": "global-dollar",
+    "currency": "DKK",
+    "symbol": "USDG"
+  },
+  "USYC-DKK": {
+    "coinId": "hashnote-usyc",
+    "currency": "DKK",
+    "symbol": "USYC"
+  },
+  "UNI-DKK": {
+    "coinId": "uniswap",
+    "currency": "DKK",
+    "symbol": "UNI"
+  },
+  "AVAX-DKK": {
+    "coinId": "avalanche-2",
+    "currency": "DKK",
+    "symbol": "AVAX"
+  },
+  "PYUSD-DKK": {
+    "coinId": "paypal-usd",
+    "currency": "DKK",
+    "symbol": "PYUSD"
+  },
+  "USDY-DKK": {
+    "coinId": "ondo-us-dollar-yield",
+    "currency": "DKK",
+    "symbol": "USDY"
+  },
+  "BUIDL-DKK": {
+    "coinId": "blackrock-usd-institutional-digital-liquidity-fund",
+    "currency": "DKK",
+    "symbol": "BUIDL"
+  },
+  "EURSAFO-DKK": {
+    "coinId": "spiko-amundi-overnight-swap-fund-eur",
+    "currency": "DKK",
+    "symbol": "EURSAFO"
+  },
+  "SUI-DKK": {
+    "coinId": "sui",
+    "currency": "DKK",
+    "symbol": "SUI"
+  },
+  "GRAM-DKK": {
+    "coinId": "the-open-network",
+    "currency": "DKK",
+    "symbol": "GRAM"
+  },
+  "USD1-DKK": {
+    "coinId": "usd1-wlfi",
+    "currency": "DKK",
+    "symbol": "USD1"
+  },
+  "HBAR-DKK": {
+    "coinId": "hedera-hashgraph",
+    "currency": "DKK",
+    "symbol": "HBAR"
+  },
+  "TAO-DKK": {
+    "coinId": "bittensor",
+    "currency": "DKK",
+    "symbol": "TAO"
+  },
+  "SHIB-DKK": {
+    "coinId": "shiba-inu",
+    "currency": "DKK",
+    "symbol": "SHIB"
+  },
+  "U-DKK": {
+    "coinId": "united-stables",
+    "currency": "DKK",
+    "symbol": "U"
+  },
+  "OKB-DKK": {
+    "coinId": "okb",
+    "currency": "DKK",
+    "symbol": "OKB"
+  },
+  "CRO-DKK": {
+    "coinId": "crypto-com-chain",
+    "currency": "DKK",
+    "symbol": "CRO"
+  },
+  "QNT-DKK": {
+    "coinId": "quant-network",
+    "currency": "DKK",
+    "symbol": "QNT"
+  },
+  "PEPE-DKK": {
+    "coinId": "pepe",
+    "currency": "DKK",
+    "symbol": "PEPE"
+  },
+  "USDF-DKK": {
+    "coinId": "falcon-finance",
+    "currency": "DKK",
+    "symbol": "USDF"
+  },
+  "ENA-DKK": {
+    "coinId": "ethena",
+    "currency": "DKK",
+    "symbol": "ENA"
+  },
+  "PAXG-DKK": {
+    "coinId": "pax-gold",
+    "currency": "DKK",
+    "symbol": "PAXG"
+  },
+  "OUSD-DKK": {
+    "coinId": "open-usd",
+    "currency": "DKK",
+    "symbol": "OUSD"
+  },
+  "USDD-DKK": {
+    "coinId": "usdd",
+    "currency": "DKK",
+    "symbol": "USDD"
+  },
+  "VVV-DKK": {
+    "coinId": "venice-token",
+    "currency": "DKK",
+    "symbol": "VVV"
+  },
+  "AAVE-DKK": {
+    "coinId": "aave",
+    "currency": "DKK",
+    "symbol": "AAVE"
+  },
+  "BFUSD-DKK": {
+    "coinId": "bfusd",
+    "currency": "DKK",
+    "symbol": "BFUSD"
+  },
+  "JST-DKK": {
+    "coinId": "just",
+    "currency": "DKK",
+    "symbol": "JST"
+  },
+  "USDGO-DKK": {
+    "coinId": "usdgo",
+    "currency": "DKK",
+    "symbol": "USDGO"
+  },
+  "M-DKK": {
+    "coinId": "memecore",
+    "currency": "DKK",
+    "symbol": "M"
+  },
+  "RAIN-DKK": {
+    "coinId": "rain",
+    "currency": "DKK",
+    "symbol": "RAIN"
+  },
+  "HTX-DKK": {
+    "coinId": "htx-dao",
+    "currency": "DKK",
+    "symbol": "HTX"
+  },
+  "MORPHO-DKK": {
+    "coinId": "morpho",
+    "currency": "DKK",
+    "symbol": "MORPHO"
+  },
+  "PIEVERSE-DKK": {
+    "coinId": "pieverse",
+    "currency": "DKK",
+    "symbol": "PIEVERSE"
+  },
+  "ASTER-DKK": {
+    "coinId": "aster-2",
+    "currency": "DKK",
+    "symbol": "ASTER"
+  },
+  "SKY-DKK": {
+    "coinId": "sky",
+    "currency": "DKK",
+    "symbol": "SKY"
+  },
+  "ALGO-DKK": {
+    "coinId": "algorand",
+    "currency": "DKK",
+    "symbol": "ALGO"
+  },
+  "WLD-DKK": {
+    "coinId": "worldcoin-wld",
+    "currency": "DKK",
+    "symbol": "WLD"
+  },
+  "DOT-DKK": {
+    "coinId": "polkadot",
+    "currency": "DKK",
+    "symbol": "DOT"
+  },
+  "PUMP-DKK": {
+    "coinId": "pump-fun",
+    "currency": "DKK",
+    "symbol": "PUMP"
+  },
+  "BTW-DKK": {
+    "coinId": "bitway",
+    "currency": "DKK",
+    "symbol": "BTW"
+  },
+  "BGB-DKK": {
+    "coinId": "bitget-token",
+    "currency": "DKK",
+    "symbol": "BGB"
+  },
+  "ICP-DKK": {
+    "coinId": "internet-computer",
+    "currency": "DKK",
+    "symbol": "ICP"
+  },
+  "ETC-DKK": {
+    "coinId": "ethereum-classic",
+    "currency": "DKK",
+    "symbol": "ETC"
+  },
+  "USTB-DKK": {
+    "coinId": "superstate-short-duration-us-government-securities-fund-ustb",
+    "currency": "DKK",
+    "symbol": "USTB"
+  },
+  "ONDO-DKK": {
+    "coinId": "ondo-finance",
+    "currency": "DKK",
+    "symbol": "ONDO"
+  },
+  "GT-DKK": {
+    "coinId": "gatechain-token",
+    "currency": "DKK",
+    "symbol": "GT"
+  },
+  "ARB-DKK": {
+    "coinId": "arbitrum",
+    "currency": "DKK",
+    "symbol": "ARB"
+  },
+  "EURCV-DKK": {
+    "coinId": "societe-generale-forge-eurcv",
+    "currency": "DKK",
+    "symbol": "EURCV"
+  },
+  "SOFID-DKK": {
+    "coinId": "sofiusd",
+    "currency": "DKK",
+    "symbol": "SOFID"
+  },
+  "GHO-DKK": {
+    "coinId": "gho",
+    "currency": "DKK",
+    "symbol": "GHO"
+  },
+  "JAAA-DKK": {
+    "coinId": "janus-henderson-anemoy-aaa-clo-fund",
+    "currency": "DKK",
+    "symbol": "JAAA"
+  },
+  "JUP-DKK": {
+    "coinId": "jupiter-exchange-solana",
+    "currency": "DKK",
+    "symbol": "JUP"
+  },
+  "MNT-DKK": {
+    "coinId": "mantle",
+    "currency": "DKK",
+    "symbol": "MNT"
+  },
+  "NIGHT-DKK": {
+    "coinId": "midnight-3",
+    "currency": "DKK",
+    "symbol": "NIGHT"
+  },
+  "PI-DKK": {
+    "coinId": "pi-network",
+    "currency": "DKK",
+    "symbol": "PI"
+  },
+  "LIT-DKK": {
+    "coinId": "lighter",
+    "currency": "DKK",
+    "symbol": "LIT"
+  },
+  "PEARL-DKK": {
+    "coinId": "pearl-2",
+    "currency": "DKK",
+    "symbol": "PEARL"
+  },
+  "KAS-DKK": {
+    "coinId": "kaspa",
+    "currency": "DKK",
+    "symbol": "KAS"
+  },
+  "POL-DKK": {
+    "coinId": "polygon-ecosystem-token",
+    "currency": "DKK",
+    "symbol": "POL"
+  },
+  "XDC-DKK": {
+    "coinId": "xdce-crowd-sale",
+    "currency": "DKK",
+    "symbol": "XDC"
+  },
+  "RENDER-DKK": {
+    "coinId": "render-token",
+    "currency": "DKK",
+    "symbol": "RENDER"
+  },
+  "USD0-DKK": {
+    "coinId": "usual-usd",
+    "currency": "DKK",
+    "symbol": "USD0"
+  },
+  "BDX-DKK": {
+    "coinId": "beldex",
+    "currency": "DKK",
+    "symbol": "BDX"
+  },
+  "EURC-DKK": {
+    "coinId": "euro-coin",
+    "currency": "DKK",
+    "symbol": "EURC"
+  },
+  "BIAN-DKK": {
+    "coinId": "bianrensheng",
+    "currency": "DKK",
+    "symbol": "币安人生"
+  },
+  "NEXO-DKK": {
+    "coinId": "nexo",
+    "currency": "DKK",
+    "symbol": "NEXO"
+  },
+  "ATOM-DKK": {
+    "coinId": "cosmos",
+    "currency": "DKK",
+    "symbol": "ATOM"
+  },
+  "TUSD-DKK": {
+    "coinId": "true-usd",
+    "currency": "DKK",
+    "symbol": "TUSD"
+  },
+  "INJ-DKK": {
+    "coinId": "injective-protocol",
+    "currency": "DKK",
+    "symbol": "INJ"
+  },
+  "EUTBL-DKK": {
+    "coinId": "eutbl",
+    "currency": "DKK",
+    "symbol": "EUTBL"
+  },
+  "CAKE-DKK": {
+    "coinId": "pancakeswap-token",
+    "currency": "DKK",
+    "symbol": "CAKE"
+  },
+  "ZRO-DKK": {
+    "coinId": "layerzero",
+    "currency": "DKK",
+    "symbol": "ZRO"
+  },
+  "STRK-DKK": {
+    "coinId": "starknet",
+    "currency": "DKK",
+    "symbol": "STRK"
+  },
+  "APEPE-DKK": {
+    "coinId": "ape-and-pepe",
+    "currency": "DKK",
+    "symbol": "APEPE"
+  },
+  "BTT-DKK": {
+    "coinId": "bittorrent",
+    "currency": "DKK",
+    "symbol": "BTT"
+  },
+  "FIL-DKK": {
+    "coinId": "filecoin",
+    "currency": "DKK",
+    "symbol": "FIL"
+  },
+  "VET-DKK": {
+    "coinId": "vechain",
+    "currency": "DKK",
+    "symbol": "VET"
+  },
+  "DASH-DKK": {
+    "coinId": "dash",
+    "currency": "DKK",
+    "symbol": "DASH"
+  },
+  "KCS-DKK": {
+    "coinId": "kucoin-shares",
+    "currency": "DKK",
+    "symbol": "KCS"
+  },
+  "FLR-DKK": {
+    "coinId": "flare-networks",
+    "currency": "DKK",
+    "symbol": "FLR"
+  },
+  "HASH-DKK": {
+    "coinId": "hash-2",
+    "currency": "DKK",
+    "symbol": "HASH"
+  },
+  "ETHFI-DKK": {
+    "coinId": "ether-fi",
+    "currency": "DKK",
+    "symbol": "ETHFI"
+  },
+  "DRV-DKK": {
+    "coinId": "derive",
+    "currency": "DKK",
+    "symbol": "DRV"
+  },
+  "STX-DKK": {
+    "coinId": "blockstack",
+    "currency": "DKK",
+    "symbol": "STX"
+  },
+  "RAY-DKK": {
+    "coinId": "raydium",
+    "currency": "DKK",
+    "symbol": "RAY"
+  },
+  "KAU-DKK": {
+    "coinId": "kinesis-gold",
+    "currency": "DKK",
+    "symbol": "KAU"
+  },
+  "PYTH-DKK": {
+    "coinId": "pyth-network",
+    "currency": "DKK",
+    "symbol": "PYTH"
+  },
+  "ADI-DKK": {
+    "coinId": "adi-token",
+    "currency": "DKK",
+    "symbol": "ADI"
+  },
+  "APT-DKK": {
+    "coinId": "aptos",
+    "currency": "DKK",
+    "symbol": "APT"
+  },
+  "AERO-DKK": {
+    "coinId": "aero",
+    "currency": "DKK",
+    "symbol": "AERO"
+  },
+  "OUSG-DKK": {
+    "coinId": "ousg",
+    "currency": "DKK",
+    "symbol": "OUSG"
+  },
+  "SAFO-DKK": {
+    "coinId": "safo",
+    "currency": "DKK",
+    "symbol": "SAFO"
+  },
+  "APXUSD-DKK": {
+    "coinId": "apxusd",
+    "currency": "DKK",
+    "symbol": "APXUSD"
+  },
+  "BSV-DKK": {
+    "coinId": "bitcoin-cash-sv",
+    "currency": "DKK",
+    "symbol": "BSV"
+  },
+  "TRUMP-DKK": {
+    "coinId": "official-trump",
+    "currency": "DKK",
+    "symbol": "TRUMP"
+  },
+  "ONYC-DKK": {
+    "coinId": "onyc",
+    "currency": "DKK",
+    "symbol": "ONYC"
+  },
+  "FDUSD-DKK": {
+    "coinId": "first-digital-usd",
+    "currency": "DKK",
+    "symbol": "FDUSD"
+  },
+  "SUN-DKK": {
+    "coinId": "sun-token",
+    "currency": "DKK",
+    "symbol": "SUN"
+  },
+  "MGLO-DKK": {
+    "coinId": "midas-fasanara-global-open",
+    "currency": "DKK",
+    "symbol": "MGLO"
+  },
+  "BTSE-DKK": {
+    "coinId": "btse-token",
+    "currency": "DKK",
+    "symbol": "BTSE"
+  },
+  "PC0000031-DKK": {
+    "coinId": "tradable-na-rent-financing-platform-sstn",
+    "currency": "DKK",
+    "symbol": "PC0000031"
+  },
+  "SPX-DKK": {
+    "coinId": "spx6900",
+    "currency": "DKK",
+    "symbol": "SPX"
+  },
+  "TIA-DKK": {
+    "coinId": "celestia",
+    "currency": "DKK",
+    "symbol": "TIA"
+  },
+  "GRASS-DKK": {
+    "coinId": "grass",
+    "currency": "DKK",
+    "symbol": "GRASS"
+  },
+  "FRAX-DKK": {
+    "coinId": "frax",
+    "currency": "DKK",
+    "symbol": "FRAX"
+  },
+  "USAT-DKK": {
+    "coinId": "usa",
+    "currency": "DKK",
+    "symbol": "USAT"
+  },
+  "CRV-DKK": {
+    "coinId": "curve-dao-token",
+    "currency": "DKK",
+    "symbol": "CRV"
+  },
+  "YLDS-DKK": {
+    "coinId": "ylds",
+    "currency": "DKK",
+    "symbol": "YLDS"
+  },
+  "OHM-DKK": {
+    "coinId": "olympus",
+    "currency": "DKK",
+    "symbol": "OHM"
+  },
+  "OZO-DKK": {
+    "coinId": "ozone-chain",
+    "currency": "DKK",
+    "symbol": "OZO"
+  },
+  "BEAM-DKK": {
+    "coinId": "beam-2",
+    "currency": "DKK",
+    "symbol": "BEAM"
+  },
+  "SEI-DKK": {
+    "coinId": "sei-network",
+    "currency": "DKK",
+    "symbol": "SEI"
+  },
+  "XTZ-DKK": {
+    "coinId": "tezos",
+    "currency": "DKK",
+    "symbol": "XTZ"
+  },
+  "LUNC-DKK": {
+    "coinId": "terra-luna",
+    "currency": "DKK",
+    "symbol": "LUNC"
+  },
+  "MON-DKK": {
+    "coinId": "monad",
+    "currency": "DKK",
+    "symbol": "MON"
+  },
+  "STABLE-DKK": {
+    "coinId": "stable-2",
+    "currency": "DKK",
+    "symbol": "STABLE"
+  },
+  "SENT-DKK": {
+    "coinId": "sentient",
+    "currency": "DKK",
+    "symbol": "SENT"
+  },
+  "USX-DKK": {
+    "coinId": "usx",
+    "currency": "DKK",
+    "symbol": "USX"
+  },
+  "VIRTUAL-DKK": {
+    "coinId": "virtual-protocol",
+    "currency": "DKK",
+    "symbol": "VIRTUAL"
+  },
+  "FET-DKK": {
+    "coinId": "fetch-ai",
+    "currency": "DKK",
+    "symbol": "FET"
+  },
+  "GNO-DKK": {
+    "coinId": "gnosis",
+    "currency": "DKK",
+    "symbol": "GNO"
+  },
+  "PENGU-DKK": {
+    "coinId": "pudgy-penguins",
+    "currency": "DKK",
+    "symbol": "PENGU"
+  },
+  "USTBL-DKK": {
+    "coinId": "spiko-us-t-bills-money-market-fund",
+    "currency": "DKK",
+    "symbol": "USTBL"
+  },
+  "NVDAB-DKK": {
+    "coinId": "nvidia-bstocks",
+    "currency": "DKK",
+    "symbol": "NVDAB"
+  },
+  "NOPAL-DKK": {
+    "coinId": "nest-blackopal-liquidstone-ii-vault",
+    "currency": "DKK",
+    "symbol": "NOPAL"
+  },
+  "BONK-DKK": {
+    "coinId": "bonk",
+    "currency": "DKK",
+    "symbol": "BONK"
+  },
+  "PC0000033-DKK": {
+    "coinId": "tradable-apac-diversified-finance-provider-sstn",
+    "currency": "DKK",
+    "symbol": "PC0000033"
+  },
+  "KAIA-DKK": {
+    "coinId": "kaia",
+    "currency": "DKK",
+    "symbol": "KAIA"
+  },
+  "WLFI-DKK": {
+    "coinId": "world-liberty-financial",
+    "currency": "DKK",
+    "symbol": "WLFI"
+  },
+  "LDO-DKK": {
+    "coinId": "lido-dao",
+    "currency": "DKK",
+    "symbol": "LDO"
+  },
+  "REUSD-DKK": {
+    "coinId": "re-protocol-reusd",
+    "currency": "DKK",
+    "symbol": "REUSD"
+  },
+  "PENDLE-DKK": {
+    "coinId": "pendle",
+    "currency": "DKK",
+    "symbol": "PENDLE"
+  },
+  "BP-DKK": {
+    "coinId": "backpack",
+    "currency": "DKK",
+    "symbol": "BP"
+  },
+  "NFT-DKK": {
+    "coinId": "apenft",
+    "currency": "DKK",
+    "symbol": "NFT"
+  },
+  "FF-DKK": {
+    "coinId": "falcon-finance-ff",
+    "currency": "DKK",
+    "symbol": "FF"
+  },
+  "KOGE-DKK": {
+    "coinId": "bnb48-club-token",
+    "currency": "DKK",
+    "symbol": "KOGE"
+  },
+  "SHFL-DKK": {
+    "coinId": "shuffle-2",
+    "currency": "DKK",
+    "symbol": "SHFL"
+  },
+  "KAG-DKK": {
+    "coinId": "kinesis-silver",
+    "currency": "DKK",
+    "symbol": "KAG"
+  },
+  "CAP-DKK": {
+    "coinId": "cap-4",
+    "currency": "DKK",
+    "symbol": "CAP"
+  },
+  "GUSD-DKK": {
+    "coinId": "gusd",
+    "currency": "DKK",
+    "symbol": "GUSD"
+  },
+  "NVDAX-DKK": {
+    "coinId": "nvidia-xstock",
+    "currency": "DKK",
+    "symbol": "NVDAX"
+  },
+  "CFX-DKK": {
+    "coinId": "conflux-token",
+    "currency": "DKK",
+    "symbol": "CFX"
+  },
+  "GRT-DKK": {
+    "coinId": "the-graph",
+    "currency": "DKK",
+    "symbol": "GRT"
+  },
+  "RUNE-DKK": {
+    "coinId": "thorchain",
+    "currency": "DKK",
+    "symbol": "RUNE"
+  },
+  "FLOKI-DKK": {
+    "coinId": "floki",
+    "currency": "DKK",
+    "symbol": "FLOKI"
+  },
+  "VSN-DKK": {
+    "coinId": "vision-3",
+    "currency": "DKK",
+    "symbol": "VSN"
+  },
+  "CASH-DKK": {
+    "coinId": "cash-4",
+    "currency": "DKK",
+    "symbol": "CASH"
+  },
+  "ZBCN-DKK": {
+    "coinId": "zebec-network",
+    "currency": "DKK",
+    "symbol": "ZBCN"
+  },
+  "OP-DKK": {
+    "coinId": "optimism",
+    "currency": "DKK",
+    "symbol": "OP"
+  },
+  "KITE-DKK": {
+    "coinId": "kite-2",
+    "currency": "DKK",
+    "symbol": "KITE"
+  },
+  "GEOD-DKK": {
+    "coinId": "geodnet",
+    "currency": "DKK",
+    "symbol": "GEOD"
+  },
+  "PC0000097-DKK": {
+    "coinId": "tradable-latam-fintech-sstn",
+    "currency": "DKK",
+    "symbol": "PC0000097"
+  },
+  "DCR-DKK": {
+    "coinId": "decred",
+    "currency": "DKK",
+    "symbol": "DCR"
+  },
+  "MX-DKK": {
+    "coinId": "mx-token",
+    "currency": "DKK",
+    "symbol": "MX"
+  },
+  "CARDS-DKK": {
+    "coinId": "collector-crypt",
+    "currency": "DKK",
+    "symbol": "CARDS"
+  },
+  "GOMINING-DKK": {
+    "coinId": "gmt-token",
+    "currency": "DKK",
+    "symbol": "GOMINING"
+  },
+  "AR-DKK": {
+    "coinId": "arweave",
+    "currency": "DKK",
+    "symbol": "AR"
+  },
+  "SOON-DKK": {
+    "coinId": "soon-2",
+    "currency": "DKK",
+    "symbol": "SOON"
+  },
+  "CRVUSD-DKK": {
+    "coinId": "crvusd",
+    "currency": "DKK",
+    "symbol": "CRVUSD"
+  },
+  "JASMY-DKK": {
+    "coinId": "jasmycoin",
+    "currency": "DKK",
+    "symbol": "JASMY"
+  },
+  "JPYSC-DKK": {
+    "coinId": "jpysc",
+    "currency": "DKK",
+    "symbol": "JPYSC"
+  },
+  "APYUSD-DKK": {
+    "coinId": "apyusd",
+    "currency": "DKK",
+    "symbol": "APYUSD"
+  },
+  "USDF2-DKK": {
+    "coinId": "astherus-usdf",
+    "currency": "DKK",
+    "symbol": "USDF"
+  },
+  "DGAI-DKK": {
+    "coinId": "dgrid-ai",
+    "currency": "DKK",
+    "symbol": "DGAI"
+  },
+  "SPCXB-DKK": {
+    "coinId": "spacex-bstocks-tokenized-stock",
+    "currency": "DKK",
+    "symbol": "SPCXB"
+  },
+  "PC0000085-DKK": {
+    "coinId": "tradable-latam-middle-market-lender-sstl",
+    "currency": "DKK",
+    "symbol": "PC0000085"
+  },
+  "Q-DKK": {
+    "coinId": "quack-ai",
+    "currency": "DKK",
+    "symbol": "Q"
+  },
+  "THBILL-DKK": {
+    "coinId": "theo-short-duration-us-treasury-fund",
+    "currency": "DKK",
+    "symbol": "THBILL"
+  },
+  "RLB-DKK": {
+    "coinId": "rollbit-coin",
+    "currency": "DKK",
+    "symbol": "RLB"
+  },
+  "ENS-DKK": {
+    "coinId": "ethereum-name-service",
+    "currency": "DKK",
+    "symbol": "ENS"
+  },
+  "CRCLB-DKK": {
+    "coinId": "circle-internet-group-bstock",
+    "currency": "DKK",
+    "symbol": "CRCLB"
+  },
+  "PC0000023-DKK": {
+    "coinId": "tradable-singapore-fintech-ssl-2",
+    "currency": "DKK",
+    "symbol": "PC0000023"
+  },
+  "UB-DKK": {
+    "coinId": "unibase",
+    "currency": "DKK",
+    "symbol": "UB"
+  },
+  "ALFW-DKK": {
+    "coinId": "alpha-bulgaria-warrants",
+    "currency": "DKK",
+    "symbol": "ALFW"
+  },
+  "SKYAI-DKK": {
+    "coinId": "skyai",
+    "currency": "DKK",
+    "symbol": "SKYAI"
+  },
+  "ICNT-DKK": {
+    "coinId": "impossible-cloud-network-token",
+    "currency": "DKK",
+    "symbol": "ICNT"
+  },
+  "IOTA-DKK": {
+    "coinId": "iota",
+    "currency": "DKK",
+    "symbol": "IOTA"
+  },
+  "QRL-DKK": {
+    "coinId": "quantum-resistant-ledger",
+    "currency": "DKK",
+    "symbol": "QRL"
+  },
+  "XPL-DKK": {
+    "coinId": "plasma",
+    "currency": "DKK",
+    "symbol": "XPL"
+  },
+  "USD3-DKK": {
+    "coinId": "3jane-usd3",
+    "currency": "DKK",
+    "symbol": "USD3"
+  },
+  "THETA-DKK": {
+    "coinId": "theta-token",
+    "currency": "DKK",
+    "symbol": "THETA"
+  },
+  "PREDICT-DKK": {
+    "coinId": "predict-fun",
+    "currency": "DKK",
+    "symbol": "PREDICT"
+  },
+  "STAC-DKK": {
+    "coinId": "securitize-tokenized-aaa-clo-fund",
+    "currency": "DKK",
+    "symbol": "STAC"
+  },
+  "COCO-DKK": {
+    "coinId": "coco-2",
+    "currency": "DKK",
+    "symbol": "COCO"
+  },
+  "USELESS-DKK": {
+    "coinId": "useless-3",
+    "currency": "DKK",
+    "symbol": "USELESS"
+  },
+  "PC0000015-DKK": {
+    "coinId": "tradable-na-third-party-online-merchant-sstn",
+    "currency": "DKK",
+    "symbol": "PC0000015"
+  },
+  "BORG-DKK": {
+    "coinId": "swissborg",
+    "currency": "DKK",
+    "symbol": "BORG"
+  },
+  "AKT-DKK": {
+    "coinId": "akash-network",
+    "currency": "DKK",
+    "symbol": "AKT"
+  },
+  "S-DKK": {
+    "coinId": "sonic-3",
+    "currency": "DKK",
+    "symbol": "S"
+  },
+  "WIF-DKK": {
+    "coinId": "dogwifcoin",
+    "currency": "DKK",
+    "symbol": "WIF"
+  },
+  "AXYC-DKK": {
+    "coinId": "axycoin",
+    "currency": "DKK",
+    "symbol": "AXYC"
+  },
+  "CRCLX-DKK": {
+    "coinId": "circle-xstock",
+    "currency": "DKK",
+    "symbol": "CRCLX"
+  },
+  "PC0000077-DKK": {
+    "coinId": "tradable-singapore-fintech-ssl",
+    "currency": "DKK",
+    "symbol": "PC0000077"
+  },
+  "UUSD-DKK": {
+    "coinId": "unity-usd",
+    "currency": "DKK",
+    "symbol": "UUSD"
+  },
+  "XCN-DKK": {
+    "coinId": "chain-2",
+    "currency": "DKK",
+    "symbol": "XCN"
+  },
+  "BC-DKK": {
+    "coinId": "bc-token",
+    "currency": "DKK",
+    "symbol": "BC"
+  },
+  "STRCX-DKK": {
+    "coinId": "strategy-pp-variable-xstock",
+    "currency": "DKK",
+    "symbol": "STRCX"
+  },
+  "AUSD-DKK": {
+    "coinId": "agora-dollar",
+    "currency": "DKK",
+    "symbol": "AUSD"
+  },
+  "TWT-DKK": {
+    "coinId": "trust-wallet-token",
+    "currency": "DKK",
+    "symbol": "TWT"
+  },
+  "DBR-DKK": {
+    "coinId": "debridge",
+    "currency": "DKK",
+    "symbol": "DBR"
+  },
+  "KMNO-DKK": {
+    "coinId": "kamino",
+    "currency": "DKK",
+    "symbol": "KMNO"
+  },
+  "CHFAU-DKK": {
+    "coinId": "allunity-chf",
+    "currency": "DKK",
+    "symbol": "CHFAU"
+  },
+  "NEO-DKK": {
+    "coinId": "neo",
+    "currency": "DKK",
+    "symbol": "NEO"
+  },
+  "COMP-DKK": {
+    "coinId": "compound-governance-token",
+    "currency": "DKK",
+    "symbol": "COMP"
+  },
+  "BR-DKK": {
+    "coinId": "bedrock-token",
+    "currency": "DKK",
+    "symbol": "BR"
+  },
+  "TRAC-DKK": {
+    "coinId": "origintrail",
+    "currency": "DKK",
+    "symbol": "TRAC"
+  },
+  "MSTRX-DKK": {
+    "coinId": "microstrategy-xstock",
+    "currency": "DKK",
+    "symbol": "MSTRX"
+  },
+  "A-DKK": {
+    "coinId": "vaulta",
+    "currency": "DKK",
+    "symbol": "A"
+  },
+  "MWC-DKK": {
+    "coinId": "mimblewimblecoin",
+    "currency": "DKK",
+    "symbol": "MWC"
+  },
+  "BAT-DKK": {
+    "coinId": "basic-attention-token",
+    "currency": "DKK",
+    "symbol": "BAT"
+  },
+  "FLUID-DKK": {
+    "coinId": "instadapp",
+    "currency": "DKK",
+    "symbol": "FLUID"
+  },
+  "AVUSD-DKK": {
+    "coinId": "avant-usd",
+    "currency": "DKK",
+    "symbol": "AVUSD"
+  },
+  "MANA-DKK": {
+    "coinId": "decentraland",
+    "currency": "DKK",
+    "symbol": "MANA"
+  },
+  "OZA-DKK": {
+    "coinId": "ozapay",
+    "currency": "DKK",
+    "symbol": "OZA"
+  },
+  "AXS-DKK": {
+    "coinId": "axie-infinity",
+    "currency": "DKK",
+    "symbol": "AXS"
+  },
+  "SOSO-DKK": {
+    "coinId": "sosovalue",
+    "currency": "DKK",
+    "symbol": "SOSO"
+  },
+  "PC0000049-DKK": {
+    "coinId": "tradable-eu-latam-pos-financing-sstl",
+    "currency": "DKK",
+    "symbol": "PC0000049"
+  },
+  "USD.INFRA-DKK": {
+    "coinId": "usd-infra",
+    "currency": "DKK",
+    "symbol": "USD.INFRA"
+  },
+  "YZY-DKK": {
+    "coinId": "yzy",
+    "currency": "DKK",
+    "symbol": "YZY"
+  },
+  "SN51-DKK": {
+    "coinId": "celium",
+    "currency": "DKK",
+    "symbol": "SN51"
+  },
+  "MET-DKK": {
+    "coinId": "meteora",
+    "currency": "DKK",
+    "symbol": "MET"
+  },
+  "FRXUSD-DKK": {
+    "coinId": "frax-usd",
+    "currency": "DKK",
+    "symbol": "FRXUSD"
+  }
+}
